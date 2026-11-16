@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Compiled programs and debug symbols
+output/
+*.dSYM/
